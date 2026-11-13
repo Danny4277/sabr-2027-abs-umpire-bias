@@ -1,0 +1,55 @@
+block,label,predictor,outcome,n,slope,ci_low,ci_high
+2021-2023 -> next season,toward individualized (run-value objective),progress_individual,rv100,487,0.007475614251373108,-0.056759644415270975,0.07825513638151464
+2021-2023 -> next season,toward individualized (run-value objective),progress_individual,swstr_rate,487,-0.09457465103785212,-0.16946643623234486,-0.011920436863227642
+2021-2023 -> next season,toward individualized (run-value objective),progress_individual,whiff_rate,487,-0.071974635974483,-0.1598693725088084,0.017449753004362367
+2021-2023 -> next season,toward individualized (swinging-strike objective),progress_individual_sw,rv100,487,0.02174584244756672,-0.0438905652965332,0.08858670294111429
+2021-2023 -> next season,toward individualized (swinging-strike objective),progress_individual_sw,swstr_rate,487,0.05118748339981766,-0.02309811119687415,0.12898856556456517
+2021-2023 -> next season,toward individualized (swinging-strike objective),progress_individual_sw,whiff_rate,487,0.05099144964147845,-0.039500728519401763,0.14189297220349392
+2021-2023 -> next season,toward league-average slider,progress_league,rv100,487,-0.010498474713255379,-0.07719881100235002,0.06111653269912684
+2021-2023 -> next season,toward league-average slider,progress_league,swstr_rate,487,0.0927034611820145,0.00166739081254656,0.1797163046052031
+2021-2023 -> next season,toward league-average slider,progress_league,whiff_rate,487,0.06789212241869919,-0.02903926605531465,0.16297179465788866
+2021-2023 -> next season,toward generic optimum,progress_generic,rv100,487,-0.037130130523302274,-0.10432052084741736,0.03138566073488834
+2021-2023 -> next season,toward generic optimum,progress_generic,swstr_rate,487,0.02149026408398641,-0.06141899876115319,0.10563170092277857
+2021-2023 -> next season,toward generic optimum,progress_generic,whiff_rate,487,0.06667531742878507,-0.018797774271472147,0.15287876741601922
+2021-2023 -> next season,model-predicted run-value gain of the actual change,model_gain_xrv100,rv100,487,0.053069151070844534,-0.020984900229182243,0.1265947046277151
+2021-2023 -> next season,model-predicted run-value gain of the actual change,model_gain_xrv100,swstr_rate,487,0.08219910806790154,-0.0015971510337385918,0.1617041294204096
+2021-2023 -> next season,model-predicted run-value gain of the actual change,model_gain_xrv100,whiff_rate,487,0.09706775898537423,0.008351445088307338,0.17913347995532855
+2021-2023 -> next season,model-predicted swinging-strike gain of the actual change,model_gain_xswstr,rv100,487,0.09387117369776532,0.02426346367816421,0.1705475756548616
+2021-2023 -> next season,model-predicted swinging-strike gain of the actual change,model_gain_xswstr,swstr_rate,487,0.24027759928054804,0.17168262927817793,0.31124199104515826
+2021-2023 -> next season,model-predicted swinging-strike gain of the actual change,model_gain_xswstr,whiff_rate,487,0.2108957646817935,0.13097063776771575,0.2942523411488357
+2024 -> 2025 (holdout),toward individualized (run-value objective),progress_individual,rv100,167,-0.054378328924911075,-0.17290599331399398,0.07046039359457028
+2024 -> 2025 (holdout),toward individualized (run-value objective),progress_individual,swstr_rate,167,0.03085004563604382,-0.11968599223140754,0.166454369884529
+2024 -> 2025 (holdout),toward individualized (run-value objective),progress_individual,whiff_rate,167,0.040060897125687334,-0.11048756843760256,0.17084577585630353
+2024 -> 2025 (holdout),toward individualized (swinging-strike objective),progress_individual_sw,rv100,167,-0.09821882837646573,-0.2272674090679246,0.036192869242629974
+2024 -> 2025 (holdout),toward individualized (swinging-strike objective),progress_individual_sw,swstr_rate,167,0.0656455154337044,-0.08723233027294629,0.20288058053403663
+2024 -> 2025 (holdout),toward individualized (swinging-strike objective),progress_individual_sw,whiff_rate,167,0.04568646182166797,-0.09310857296603853,0.180292999187344
+2024 -> 2025 (holdout),toward league-average slider,progress_league,rv100,167,-0.015196986463208884,-0.1404756887972751,0.12143462867342719
+2024 -> 2025 (holdout),toward league-average slider,progress_league,swstr_rate,167,0.03730778003153984,-0.09054943131939011,0.16361166211760214
+2024 -> 2025 (holdout),toward league-average slider,progress_league,whiff_rate,167,0.07058815824966447,-0.048429517076025115,0.19466533869967728
+2024 -> 2025 (holdout),toward generic optimum,progress_generic,rv100,167,0.025499285610380486,-0.11535977694493063,0.1662963693133526
+2024 -> 2025 (holdout),toward generic optimum,progress_generic,swstr_rate,167,-0.045877817817065486,-0.19482364594934257,0.09883069330712156
+2024 -> 2025 (holdout),toward generic optimum,progress_generic,whiff_rate,167,0.04083799046398573,-0.09279911151456044,0.17265394617345595
+2024 -> 2025 (holdout),model-predicted run-value gain of the actual change,model_gain_xrv100,rv100,167,-0.03624403653668749,-0.16801058778842573,0.1038976895542305
+2024 -> 2025 (holdout),model-predicted run-value gain of the actual change,model_gain_xrv100,swstr_rate,167,0.021227129125232697,-0.1153985961950821,0.1592004515528312
+2024 -> 2025 (holdout),model-predicted run-value gain of the actual change,model_gain_xrv100,whiff_rate,167,-0.0006834003087393681,-0.14227791296007625,0.1355819080688332
+2024 -> 2025 (holdout),model-predicted swinging-strike gain of the actual change,model_gain_xswstr,rv100,167,-0.0923961975087295,-0.217572948834418,0.04011084206469106
+2024 -> 2025 (holdout),model-predicted swinging-strike gain of the actual change,model_gain_xswstr,swstr_rate,167,0.16873056947600262,-0.00199360216538751,0.34112799547433403
+2024 -> 2025 (holdout),model-predicted swinging-strike gain of the actual change,model_gain_xswstr,whiff_rate,167,0.06738653687699292,-0.10384223042544506,0.23745817451217532
+all,toward individualized (run-value objective),progress_individual,rv100,654,-0.009586057506751677,-0.06927028696139238,0.051810709116107426
+all,toward individualized (run-value objective),progress_individual,swstr_rate,654,-0.06115106451327995,-0.13090660926730996,0.008029956681519537
+all,toward individualized (run-value objective),progress_individual,whiff_rate,654,-0.036590503968813526,-0.11336172048247167,0.04050646964526748
+all,toward individualized (swinging-strike objective),progress_individual_sw,rv100,654,-0.006808221551649035,-0.0676859794593211,0.050949211038159505
+all,toward individualized (swinging-strike objective),progress_individual_sw,swstr_rate,654,0.05491368332400742,-0.01270798704477219,0.12563850273470614
+all,toward individualized (swinging-strike objective),progress_individual_sw,whiff_rate,654,0.05067947259798361,-0.018673230786248805,0.12809517582437868
+all,toward league-average slider,progress_league,rv100,654,-0.010085698787547392,-0.0740695940847869,0.05054617348302035
+all,toward league-average slider,progress_league,swstr_rate,654,0.08038264750996704,0.0004328927352427391,0.15574760293704248
+all,toward league-average slider,progress_league,whiff_rate,654,0.07072583461710708,-0.010985980001012717,0.14345298709406146
+all,toward generic optimum,progress_generic,rv100,654,-0.02274550817130669,-0.08390517295808791,0.03815852191115178
+all,toward generic optimum,progress_generic,swstr_rate,654,0.007914935060489126,-0.07098578704787564,0.08659559697448221
+all,toward generic optimum,progress_generic,whiff_rate,654,0.0574977567359804,-0.017993783648586906,0.13249846534437912
+all,model-predicted run-value gain of the actual change,model_gain_xrv100,rv100,654,0.03494857655804304,-0.02982356959885239,0.09522446443032322
+all,model-predicted run-value gain of the actual change,model_gain_xrv100,swstr_rate,654,0.06885762833129933,0.0011475195063002474,0.1405759015800953
+all,model-predicted run-value gain of the actual change,model_gain_xrv100,whiff_rate,654,0.07016446559100231,-0.00230255944965203,0.14509345102380455
+all,model-predicted swinging-strike gain of the actual change,model_gain_xswstr,rv100,654,0.05278903181553196,-0.00963625819976166,0.11902834697669658
+all,model-predicted swinging-strike gain of the actual change,model_gain_xswstr,swstr_rate,654,0.22400146279657845,0.15576477395425795,0.29052988676279673
+all,model-predicted swinging-strike gain of the actual change,model_gain_xswstr,whiff_rate,654,0.17682380185700308,0.09948017591618233,0.2508908481713905
