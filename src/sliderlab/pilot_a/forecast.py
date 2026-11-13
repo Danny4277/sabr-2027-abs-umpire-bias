@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 from lightgbm import LGBMClassifier, LGBMRegressor
 from sklearn.impute import SimpleImputer
-from sklearn.linear_model import LogisticRegressionCV, RidgeCV
+from sklearn.linear_model import LogisticRegression, RidgeCV
 from sklearn.metrics import brier_score_loss, roc_auc_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -225,16 +225,11 @@ def make_gbm() -> LGBMRegressor:
 
 
 def make_logistic() -> object:
+    """Fixed, fairly strong L2 penalty: no tuning, so nothing to leak."""
     return make_pipeline(
         SimpleImputer(strategy="median"),
         StandardScaler(),
-        LogisticRegressionCV(
-            Cs=10,
-            max_iter=2000,
-            l1_ratios=(0.0,),
-            scoring="neg_log_loss",
-            use_legacy_attributes=False,
-        ),
+        LogisticRegression(C=0.05, max_iter=2000),
     )
 
 
