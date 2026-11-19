@@ -12,3 +12,5 @@ data/processed/
 *.tmp
 download.log
 nb_run.log
+data/raw_abs/
+abs_download.log
