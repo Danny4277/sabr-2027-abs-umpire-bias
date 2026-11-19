@@ -35,3 +35,4 @@ The answer is yes. Challenge scarcity leaves the umpire's pitch-type bias largel
 | P3 + P4 | The bias and the breaking-ball pocket survive in low leverage | notebook 06, P3 figure and pocket table |
 | Strategy | Pitcher: low breaking balls in low leverage. Batter and catcher: count-based challenge rule | notebooks 05 and 06 |
 | Limits | Challenges seen only on plate-appearance-ending pitches; gradient partly predates ABS; runs, not wins | notebook 06 limits |
+| Future work | (1) Reconstruct each team's remaining challenges to test whether the bias grows as challenges run out. (2) Test whether pitchers threw more low breaking balls in low-leverage spots in 2026 than in 2025, and gained from it. (3) Umpire- and catcher-specific bias scores. (4) A dynamic challenge model: leverage × challenges left × pitch type. | Proposed; builds on notebooks 04–06 |
