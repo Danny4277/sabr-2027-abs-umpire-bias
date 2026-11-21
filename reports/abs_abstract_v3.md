@@ -19,9 +19,9 @@ We then measure each call's leverage, the win-probability swing between a ball a
 
 The results are robust. They are unchanged with home-plate-umpire fixed effects, hold under alternative leverage cut points, and did not fade in the second half of 2026. One alternative is informative: "late and close" game situations show no gradient. Challenges follow the value of the specific call (count and runners), not the drama of the game.
 
-The effect is systematic but small. Wrong strikes left standing in low leverage are worth about 17 runs per team-season. The part attributable to pitch type is about one run. Catcher framing matters more. Controlling for pitch type, pitcher, umpire and batter, it remains a repeatable skill worth about ±4 runs per season. Its spread fell 66% on high-leverage calls but only 28% on low-leverage ones. Challenge scarcity preserves the umpire's pitch-type bias, but for pitchers it offers a consistent, modest edge rather than a large one. For batters and catchers, the strategy is clear: spend challenges on high-value counts, where they already concentrate.
+The effect is systematic but small. Wrong strikes left standing in low leverage are worth about 17 runs per team-season. The part attributable to pitch type is about one run. Catcher framing matters more. Controlling for pitch type, pitcher, umpire and batter, it remains a repeatable skill worth about 4 runs per season for a one-standard-deviation framer (95% CI 3.4–4.7), down from 5.3 in 2025. Challenge scarcity preserves the umpire's pitch-type bias, but for pitchers it offers a consistent, modest edge rather than a large one. For batters and catchers, the strategy is clear: spend challenges on high-value counts, where they already concentrate.
 
-*(448 words including the title; check against the 2027 call's limit before submitting)*
+*(447 words including the title; check against the 2027 call's limit before submitting)*
 
 ---
 
@@ -37,7 +37,7 @@ The effect is systematic but small. Wrong strikes left standing in low leverage 
 | P3 + P4 | The bias and the breaking-ball pocket survive in low leverage | notebook 06, P3 figure and pocket table |
 | Robustness | Umpire fixed effects; leverage cut points; first vs second half; "late & close" fails, so the mechanism is count and runners | notebook 07, checks 1–3 |
 | How big? | About 17 runs per team of surviving low-leverage wrong strikes; about 1 run from pitch type | notebook 07, check 4 |
-| Framing still pays | Controlled framing (pitch type, pitcher, umpire, batter): about ±4 runs a season, repeatable (split-half r 0.57–0.66), spread down 66% on high-leverage calls vs 28% on low | notebook 08 |
+| Framing still pays | Controlled framing (pitch type, pitcher, umpire, batter): 1 SD = 4.0 runs a season in 2026 [3.4, 4.7] vs 5.3 in 2025 [4.4, 6.3]; ratio 0.76 [0.60, 0.97]; repeatable (split-half r 0.57–0.66). Framing by leverage tier is too noisy to claim | notebook 08 |
 | Strategy | Batter and catcher: count-based challenge rule. Pitcher: low breaking balls in low-leverage counts, a small but consistent edge | notebooks 05 and 06 |
 | Limits | Challenges seen only on plate-appearance-ending pitches; gradient partly predates ABS; small in wins | notebooks 06 and 07 |
 | Future work | (1) Reconstruct each team's remaining challenges to test whether the bias grows as challenges run out. (2) Test whether pitchers threw more low breaking balls in low-leverage spots in 2026 than in 2025, and gained from it. (3) Umpire- and catcher-specific bias scores. (4) A dynamic challenge model: leverage × challenges left × pitch type. | Proposed; builds on notebooks 04–07 |
