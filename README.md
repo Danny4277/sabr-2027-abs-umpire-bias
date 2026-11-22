@@ -187,3 +187,7 @@ tests/                 unit tests on synthetic data (no network)
 ## Data source
 
 Pitch-level data from MLB's [Baseball Savant](https://baseballsavant.mlb.com/csv-docs) Statcast search.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Statcast data is not included; it is downloaded from Baseball Savant and subject to MLB's terms.
