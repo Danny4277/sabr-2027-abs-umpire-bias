@@ -67,6 +67,22 @@ Exact figures, intervals, and plots are in the notebooks and in [`reports/`](rep
 
 Pilot B has the strongest evidence. A natural framing is *predicting what a slider will do after a planned change*, with Pilot C's retrospective test as the standard any recommendation system should have to pass.
 
+## Submitted research: ABS pitch-type bias
+
+After the three pilots, the submitted SABR 2027 abstract (general track) studies the 2026 ABS challenge system:
+**"Same Spot, Different Call: The Umpire's Pitch-Type Bias Survives the ABS Challenge System"**
+([text](reports/abs_abstract_final.md), [PDF](reports/Daniel_Hernandez_SABR_Abstract.pdf)).
+
+| Notebook | What it does |
+|---|---|
+| [04_abs_pitch_shape](notebooks/04_abs_pitch_shape.ipynb) | Location-plane correction (front vs mid-plate), umpire pitch-type bias 2025 vs 2026 |
+| [05_abs_strategy](notebooks/05_abs_strategy.ipynb) | Challenge break-even rule and pitcher aim maps |
+| [06_abs_leverage](notebooks/06_abs_leverage.ipynb) | Call leverage; where challenges and corrections concentrate |
+| [07_abs_robustness](notebooks/07_abs_robustness.ipynb) | Umpire fixed effects, leverage definitions, season halves, effect size |
+| [08_framing_controls](notebooks/08_framing_controls.ipynb) | Catcher framing with pitch-type, pitcher, umpire and batter controls, with confidence intervals |
+
+These notebooks read 2025-2026 Statcast pulls in `data/raw_abs/` and `data/raw_abs_wp/` (not committed; re-downloadable).
+
 ## What these pilots cannot show
 
 - Public Statcast has no grip or seam-orientation data, so no pilot can say *how* to throw a pitch.
