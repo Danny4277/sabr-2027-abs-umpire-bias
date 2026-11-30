@@ -15,7 +15,7 @@
 
 ---
 
-## 🧢 The pitch, in plain English
+## 🧢 The pitch
 
 In 2026, Major League Baseball introduced the **Automated Ball-Strike (ABS) challenge system**. Umpires still call every pitch, but each team gets two challenges a game, and Hawk-Eye decides who was right.
 
@@ -229,8 +229,8 @@ The first run downloads about eight seasons of Statcast (20–40 minutes). The A
 ### Locally
 
 ```bash
-git clone https://github.com/Danny4277/sabr-2027-slider-pilots.git
-cd sabr-2027-slider-pilots
+git clone https://github.com/Danny4277/sabr-2027-abs-umpire-bias.git
+cd sabr-2027-abs-umpire-bias
 python -m venv .venv && source .venv/bin/activate
 make install        # pip install -e ".[dev]"
 make data           # download Statcast and build the shared tables
