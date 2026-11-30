@@ -21,6 +21,11 @@ In 2026, Major League Baseball introduced the **Automated Ball-Strike (ABS) chal
 
 You'd expect that to clean up the strike zone. It mostly did, with one exception: **umpires still call the same spot differently depending on what pitch was thrown.** A curveball just below the zone gets called a strike far more often than a fastball in the exact same place, and that was as true in 2026 as it was in 2025. The bias survives because teams save their two challenges for big moments, so the everyday calls where it lives almost never get reviewed.
 
+That raises two questions for what comes next:
+
+1. ⚖️ **Are two challenges per team enough** to fix the problem ABS was introduced to solve?
+2. 🎯 **Could pitchers exploit the bias more deliberately?**
+
 ---
 
 ## 📊 Box score
